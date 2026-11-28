@@ -79,18 +79,35 @@ table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 30px;
+    background-color: rgba(234, 215, 255, 0.6);
 }
 
 th, td {
     border-bottom: 1px solid #000000;
     padding: 10px;
     text-align: left;
+    
 }
 
 th {
     font-weight: bold;
+    background-color: #6e6597;
 }
 
+tr:hover {
+    background-color: #9edd39;
+}
+
+/* Artistivalikko*/
+
+.artistikortti {
+    background-color: rgba(161, 37, 165, 0.5);
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #555;
+}
 
 
 /* Lippupainikkeen asetukset */
