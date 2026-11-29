@@ -218,3 +218,48 @@ lipunvarauslomake legend {
     background-color: rgb(57, 135, 224);
     color: #000000;
 }
+
+
+.aikataulupainike {
+display: inline-block;
+    background-color: rgba(195, 156, 202, 0.8);
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    align-self: center;
+    width: fit-content;
+    margin: 15px auto;
+}
+
+.aikataulupainike:hover {
+    background-color: rgb(57, 135, 224);
+}
+
+/*lipunvarauksen laatikko*/
+
+
+
+.vahvistuslaatikko {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Vahvistusmerkki */
+.vahvistusmerkki {
+    display: inline-block;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 45px;
+    line-height: 45px;
+}
