@@ -253,8 +253,8 @@ display: inline-block;
     box-sizing: border-box;
 }
 
-/* Vahvistusmerkki */
-.vahvistusmerkki {
+/* Vahvistuslaatikon hymiö */
+.hymiö {
     display: inline-block;
     color: white;
     font-size: 28px;
@@ -262,4 +262,24 @@ display: inline-block;
     border-radius: 50%;
     width: 45px;
     line-height: 45px;
+}
+
+/*Etusivun sisältöpainikeet*/
+.etusivupainike {
+    display: inline-block;
+    background-color: rgb(238, 116, 232);
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    align-self: center;
+    width: fit-content;
+    margin: 15px auto;
+}
+
+.etusivupainike:hover {
+    background-color: rgb(57, 135, 224);
+
 }
