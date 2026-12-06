@@ -76,6 +76,7 @@ nav a:hover {
 
 /* Aikataulun taulukon asetukset */
 table {
+    table-layout: fixed;
     width: 100%;
     border-collapse: collapse;
     margin-top: 30px;
@@ -180,7 +181,7 @@ lipunvarauslomake legend {
     color: #000000;
 }
 
-.lippusivu > h2,
+.lippusivu > h1,
 .lippusivu > p {
     text-align: center;
 }
@@ -290,7 +291,7 @@ INFO SIVU
 /* Info-sivu grid*/
 .infogrid {
     display: grid;
-    grid-template-columns: repeat (2, 1fr);
+    grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
 

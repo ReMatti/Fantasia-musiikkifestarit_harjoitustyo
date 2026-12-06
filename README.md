@@ -24,3 +24,16 @@ NET-15 tehty. 29.11
 Suunniteltu sivustolle visuaalisempi ilme ja yhtenäinen värimaailma, tämä toteutettu joka sivulle, jotta ulkoasu on yhtenäinen.
 Toteutettu selkeästi erottuvat painikkeet ja linkit, sekä että ne toimivat.
 Artisti katsauksesta pääsee helposti aikatauluun ja aikataulukosta pääsee artistin nimestä takaisin esiintyjiin.
+
+NET-25 tehty. 6.12
+Suunniteltu yhteystiedot sivu ja tehty sijoittelu sinne.
+Yhteystiedot on tehty, jossa on sähköposti, puh.numero ja sosiaalisen median linkit. Sosiaalisen median linkit vievät sivujen etusivulle, koska projetillamme ei ole sosiaalista mediaa.
+Tarkistettu NET sisällä olevat asiat ja sivusto toimii tietokoneella sekä mobiililla.
+
+NET-31 tehty. 6.12
+Lipputyypit on suunniteltu ja lisätty liput sivulle. Hinnat lisätty.
+Varauslomake toimii yhä.
+Tarkistettu toiminta tietokoneella sekä mobiililla.
+
+BONUS
+Lisätty muutama artisti kuva.
