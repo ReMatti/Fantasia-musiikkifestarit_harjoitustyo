@@ -283,3 +283,75 @@ display: inline-block;
     background-color: rgb(57, 135, 224);
 
 }
+
+/*******************
+INFO SIVU
+********************/
+/* Info-sivu grid*/
+.infogrid {
+    display: grid;
+    grid-template-columns: repeat (2, 1fr);
+    gap: 20px;
+}
+
+/* Info-sivun laatikot */
+.infolaatikko {
+    background-color: rgba(233, 190, 233, 0.5);
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #555;
+    text-align: center;
+}
+
+.yhteystiedot,
+.kuvalahteet {
+    grid-column: 1 / -1;
+}
+
+
+/*somenapit*/
+.somepainike {
+    display: inline-block;
+    background-color: rgb(238, 116, 232);
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    align-self: center;
+    width: fit-content;
+    margin: 15px auto;
+}
+
+.somepainike:hover {
+    background-color: rgb(57, 135, 224);
+}
+
+
+/*********************
+MEDIA
+**********************/
+
+@media (max-width: 600px) {
+
+    .infogrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/*************
+Artisti kuvat
+**************/
+
+.artisti-kuva {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 10px;
+}
